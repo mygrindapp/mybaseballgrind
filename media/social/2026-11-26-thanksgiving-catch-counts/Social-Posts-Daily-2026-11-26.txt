@@ -1,0 +1,83 @@
+MYGRIND DAILY SOCIAL — Thursday, 2026-11-26 (Thanksgiving)
+Lead audience: BASEBALL (day-of-year 330 % 3 = 0)
+Theme: Thursday = Drill / training tip. November anchor = Thanksgiving Day: the backyard catch before dinner is a real rep. Drill: 25 throws with a purpose, every one to the partner's chest, last 10 stretched to a comfortable long toss (no max effort). Belief shift (more games don't make your player better, what they do between games does). Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Practice entry, "On My Own", solo work type LONG TOSS (softball: LONG TOSS + FIELDING), with the "What did I work on today?" field filled with a Thanksgiving catch note. Dated Thursday, November 26, 2026. Zero generated pixels. Demo data.
+  Variety: first Long Toss solo entry (11/17 was Tee Work; 11/19 Thursday was Mobility workout).
+  Both sports: BASEBALL card posts; SOFTBALL card ("Backyard catch is still a rep.", pink softball accent) ships as the pair.
+  Context: Coach's Black Friday promo (code BLACKFRIDAY, 6 months free, Fri to Cyber Monday) is already scheduled Fri 9:00 AM; today's caption carries a one-line P.S. tease, no URL.
+Video day note: Thursday is a Reel day. Script below for Coach's phone; the static card auto-posts so the day is not dark.
+
+--- INSTAGRAM / FACEBOOK CAPTION (scheduled 7:30 PM) ---
+(No URL in the Meta caption: FB Page 2-link/month cap.)
+
+The Thanksgiving catch counts.
+
+Before the turkey, somebody always grabs two gloves. An uncle, a cousin, a parent who still has an arm. That backyard catch is not nothing. It might be the most honest throwing of the week, because nobody is keeping score.
+
+Today's drill: 25 throws with a purpose. Every throw aimed at your partner's chest. Step to the target and finish through it. If the arm feels good, stretch the last 10 out to an easy long toss distance. No max effort, it's a holiday.
+
+Then one line in the journal before the pie: how many throws, what felt good, what to fix next time.
+
+In 35 years of coaching, the players who got better were not the ones with the most games in November. They were the ones who kept small reps going on quiet days, and wrote them down.
+
+Tonight, one line. (Link in bio.)
+
+Grateful for every family that lets me be part of their player's journey. Happy Thanksgiving.
+
+P.S. Black Friday starts tomorrow: 6 months of MyGrind free with code BLACKFRIDAY, Friday through Cyber Monday.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Thanksgiving · Catch." Headline: "The Thanksgiving catch counts." Subline: "25 throws with a purpose. Then one line before the pie." Below, a real screenshot of the MyGrind app's practice entry in baseball mode, dated Thursday, November 26, 2026: "On My Own" is selected, the Long Toss work type is highlighted, and the "What did I work on today?" box reads "Thanksgiving catch with my uncle in the backyard before dinner. 25 throws, every one aimed at his chest. Last 10 stretched out to about 90 feet. Arm felt loose."
+
+--- SOFTBALL PAIR CAPTION (for a second slot) ---
+
+Backyard catch is still a rep.
+
+Thanksgiving catch with a cousin before dinner counts. 25 throws, every one to the chest. Then 10 backhands off short hops while somebody watches the oven.
+
+More tournaments don't make your player better. What they do between them does.
+
+Tonight, one line: how many throws, what felt good. (Link in bio.)
+
+Happy Thanksgiving.
+
+P.S. Black Friday starts tomorrow: 6 months of MyGrind free with code BLACKFRIDAY, Friday through Cyber Monday.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT (softball): A cream MyGrind card, eyebrow "Thanksgiving · Catch," headline "Backyard catch is still a rep." Subline: "25 throws with a purpose. Then one line before the pie." Below, a real screenshot of the MyGrind app's practice entry in softball mode: "On My Own" selected, Long Toss and Fielding highlighted, and the note "Thanksgiving catch with my cousin before dinner. 25 throws, every one aimed at her chest. Then 10 backhands off short hops. Arm felt loose."
+
+--- X / TWITTER (BASEBALL 1x1 SQUARE card, Made with AI OFF: real screen) ---
+
+The Thanksgiving catch counts.
+25 throws with a purpose before the turkey. Every one to the chest.
+More games don't make your player better. What they do between them does.
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- REEL / TIKTOK SCRIPT (~12s, phone upload, 9:16 1080x1920) ---
+Hook (0-1.5s), on-screen text: "The Thanksgiving catch counts."
+Body (1.5-9s): real footage of two gloves on a backyard lawn or a parent and player playing catch before dinner (Coach's real clip), then a cut to the phone showing the practice entry (On My Own, Long Toss). On-screen text: "25 throws. Every one to the chest." then "One line before the pie."
+Close (9-12s): on-screen text "Tonight, one line." + MyGrind logo end card.
+Audio: warm acoustic, low volume.
+Caption: use the IG caption above, add #reels as the 8th tag.
+
+--- PINTEREST (2:3 1000x1500 BASEBALL PIN) ---
+Title: A 25-Throw Thanksgiving Catch Drill for Baseball and Softball Players
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball and softball accounts (Thanksgiving posts from travel ball and coaching accounts fit today)
+[ ] Capture 1 photo or clip for the content bank (backyard catch, two gloves on the lawn; doubles as Reel footage)
