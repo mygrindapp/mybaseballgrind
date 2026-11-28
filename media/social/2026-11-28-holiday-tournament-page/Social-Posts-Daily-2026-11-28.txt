@@ -1,0 +1,78 @@
+MYGRIND DAILY SOCIAL — Saturday, 2026-11-28 (Thanksgiving weekend)
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 332 % 3 = 2)
+Theme: Saturday = game day / log it after the game. November anchor = Thanksgiving weekend holiday tournaments: write game 1 down before game 2. Belief shift (more games don't make your player better, what they do between games does). Anti-"later" CTA ("Tonight, one line."). BLACKFRIDAY P.S. (promo runs through Cyber Monday).
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > GAME entry, "What happened?" + "What's the goal for next game?" filled for a Thanksgiving tournament game 1. Dated Saturday, November 28, 2026. Demo data, zero generated pixels.
+  Variety: written Game entry last used 11/6; this week = Long Toss, Training Volume, Mobility, SAT tracker.
+  Both sports: BASEBALL card ("Game 1 gets a line before game 2.") posts; SOFTBALL card ("Write it down between games.") ships as the pair.
+
+STEP ZERO: Meta Planner Sat 28 column empty; X last post 11/27 7:16 AM. Nothing covered today.
+RESULT: X LIVE 7:17 AM text + link (https://x.com/MyGrindapp/status/2126697020689912311). META: draft saved 7:19 AM with full caption (Content > Drafts), NO card attached, NOT scheduled. Coach: attach the BASEBALL 4x5 FEED card, set 7:30 PM FB + IG, leave Story toggle ON, Schedule.
+SCREEN LOCKED at fire time (CGSSessionScreenIsLocked = true): no native picker, no card attach. Fallback used.
+
+--- INSTAGRAM / FACEBOOK CAPTION (no URL: FB 2-link/month cap) ---
+
+Game 1 gets a line before game 2.
+
+Thanksgiving weekend means holiday tournaments. Two or three games, a long day at the field, a car full of tired players at the end of it. By Sunday, Saturday's first game is a blur.
+
+So between games, while the team eats, your player writes one line. What happened. What to fix in game 2. "Pulled off the curveball twice" becomes "stay closed, see it deep." That's a plan, and it took 30 seconds.
+
+This goes for every girl who plays baseball on a holiday roster this weekend, and every teammate next to her.
+
+More games don't make your player better. What they do between games does. That's what 35 years of watching who actually improved has shown me.
+
+Tonight, one line. (Link in bio.)
+
+P.S. Black Friday runs through Cyber Monday: 6 months of MyGrind free with code BLACKFRIDAY.
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Thanksgiving · Game Day." Headline: "Game 1 gets a line before game 2." Subline: "Holiday tournament? One line between games. The leftovers can wait." Below, a real screenshot of the MyGrind app's game entry in baseball mode, dated Saturday, November 28, 2026. "What happened?" reads "Thanksgiving tournament, game 1. 1 for 3, the hit was a line drive the other way. Turned two on a slow roller. Pulled off the curveball twice." "Goal for next game" reads "Game 2: stay closed on the curveball. See it deep, hit it the other way."
+
+--- SOFTBALL PAIR CAPTION ---
+
+Write it down between games.
+
+Holiday tournament this weekend? Between games, one line: what happened, what to fix in game 2. "Chased the rise ball twice" becomes "pick a lower zone and stay in it."
+
+More tournaments don't make your player better. What they do between them does.
+
+Tonight, one line. (Link in bio.)
+
+P.S. 6 months of MyGrind free with code BLACKFRIDAY, through Cyber Monday.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT (softball): A cream MyGrind card, eyebrow "Thanksgiving · Game Day," headline "Write it down between games." Below, a real screenshot of the MyGrind game entry in softball mode: "Thanksgiving tournament, game 1. 1 for 3, the hit was a line drive up the middle. Made the backhand play at short. Chased the rise ball twice." Goal: "Game 2: lay off the rise ball. Pick a lower zone and stay in it."
+
+--- X / TWITTER ---
+
+Game 1 gets a line before game 2.
+Holiday tournament? One line between games. The leftovers can wait.
+More games don't make your player better. What they do between them does.
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- REEL / TIKTOK (optional, ~12s, 9:16 1080x1920) ---
+Hook (0-1.5s): "Game 1 gets a line before game 2."
+Body: real clip of a player in the dugout between games, phone out; cut to the game entry screen. Text: "What happened." then "What to fix."
+Close: "Tonight, one line." + logo end card. Warm acoustic. Add #reels as 8th tag.
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: Between-Games Journaling for Holiday Baseball and Softball Tournaments
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs (Black Friday Reel from 11/27 is still drawing views)
+[ ] Leave 5 genuine comments on bigger youth baseball and softball accounts (holiday tournament posts fit today)
+[ ] Capture 1 photo or clip for the content bank (dugout between games)
