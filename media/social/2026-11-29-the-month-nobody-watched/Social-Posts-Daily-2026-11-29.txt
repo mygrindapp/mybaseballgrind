@@ -1,0 +1,72 @@
+MYGRIND DAILY SOCIAL — Sunday, 2026-11-29 (end of Thanksgiving weekend)
+Lead audience: BASEBALL (day-of-year 333 % 3 = 0)
+Theme: Sunday = story / credibility. Anchor = last Sunday of November, December starts Tuesday (winter = strength + goals). Belief shift (more games don't make your player better, what they do between them does). Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Home dashboard, 29-day streak card ("1 day to your next milestone"), dated Sunday, November 29, 2026. Seeded demo data, zero generated pixels.
+  Variety: dashboard last used 11/10; this week = Long Toss, Game Entry, Training Volume, Mobility.
+  Both sports: BASEBALL card ("Nobody watched November. The page did.") is the lead; SOFTBALL card ("The month nobody saw is on the page.") ships as the pair.
+
+STEP ZERO: Meta Planner Sun 29 already has a 10:00 AM REEL scheduled to FB + IG (placed outside this task; thumbnail text "Log every practice, track every..."). Meta = COVERED, no second post created. X last post 11/28, so X was open.
+RESULT: X LIVE 7:17 AM text + link (https://x.com/MyGrindapp/status/2127059333360074841). Meta: nothing added (covered by the 10 AM Reel). Today's card is banked for IG/FB later or for @youngsbaseball.
+SCREEN LOCKED at fire time (CGSSessionScreenIsLocked = true): no native picker, so X went out as text + link with no card attached.
+
+--- INSTAGRAM / FACEBOOK CAPTION (for @youngsbaseball or a later slot; no URL, FB 2-link/month cap) ---
+
+Nobody watched November. The page did.
+
+No games to drive to. No crowd, no scoreboard, no one asking how it went. Just your player, a garage, a tee, a band, a cold morning of long toss.
+
+In 35 years, I've watched a lot of players show up in February looking different. They all had one thing in common: they could tell me what they did in November. Not a feeling. The days, the reps, what they fixed.
+
+More games don't make your player better. What they do between them does.
+
+December starts Tuesday. Tonight, one line. (Link in bio.)
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Sunday · End of November." Headline: "Nobody watched November. The page did." Subline: "No crowd, no scoreboard. Just the days your player showed up, written down." Below, a real screenshot of the MyGrind app home screen in baseball mode, dated Sunday, November 29, 2026: a 29 day streak, 1 day to the next milestone (30 days), 7 of 7 days logged this week, 5 entries, 400 reps.
+
+--- SOFTBALL PAIR CAPTION ---
+
+The month nobody saw is on the page.
+
+No tournaments, no bleachers. Just the reps your player put in when nobody was keeping score. In 35 years, the players who came back better could always tell me what they did in November.
+
+More games don't make your player better. What they do between them does.
+
+December starts Tuesday. Tonight, one line. (Link in bio.)
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT (softball): Same card in softball mode, headline "The month nobody saw is on the page." Real MyGrind home screen dated Sunday, November 29, 2026 showing a 29 day streak, 7 of 7 days logged, 5 entries, 400 reps.
+
+--- X / TWITTER (POSTED) ---
+
+Nobody watched November. The page did.
+No crowd, no scoreboard. Just the days your player showed up, written down.
+More games don't make your player better. What they do between them does.
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- REEL / TIKTOK (optional, ~12s, 9:16 1080x1920) ---
+Hook (0-1.5s): "Nobody watched November."
+Body: real clip of a garage tee session or cold long toss; cut to the streak card on the phone. Text: "No crowd." then "Still on the page."
+Close: "December starts Tuesday. Tonight, one line." + logo end card. Warm acoustic. Add #reels as 8th tag.
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: Off-Season Baseball and Softball Training Journal: Make November Count
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs (watch the 10 AM Reel's comments today)
+[ ] Leave 5 genuine comments on bigger youth baseball and softball accounts
+[ ] Capture 1 photo or clip for the content bank (garage or cold-morning work)
