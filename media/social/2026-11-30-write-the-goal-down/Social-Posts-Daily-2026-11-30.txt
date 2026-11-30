@@ -1,0 +1,68 @@
+MYGRIND DAILY SOCIAL — Monday, 2026-11-30 (last day of November)
+Lead audience: SOFTBALL (day-of-year 334 % 3 = 1)
+Theme: Monday = mindset. Anchor = December starts tomorrow (winter = strength + goals). Anti-"later" CTA ("Tonight, one line: one goal, on the page.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Home > Season Goals card, 3 active goals (100 tee swings a week through December / Squat 135 for 5 clean reps by February / Hold a 3.5 GPA this semester) + 1 Season Accomplishment ("Log something every day in November", achieved Nov 29, 2026), dated Monday, November 30, 2026. Seeded demo data, zero generated pixels.
+  Variety: Season Goals last used 11/01; last 4 days = streak dashboard, Game entry, Long Toss, Training Volume.
+  Both sports: SOFTBALL card ("December is tomorrow. Write the goal down.") is the lead; BASEBALL card ("A goal in their head is a wish.") ships as the pair. Softball 9x16 STORY uses "December is tomorrow. Write it down." (the 2-line headline overflowed the story size).
+
+STEP ZERO: Meta Planner Mon 30 empty (Tue 12 PM FB+IG already scheduled separately). X last post 11/29. Today open on both.
+RESULT: X LIVE 7:18 AM with the SOFTBALL 1x1 card ("Made with AI" OFF, real screen). META: FB + IG scheduled 7:30 PM with the SOFTBALL 4x5 card, Facebook Story toggle ON (fires 7:30 PM). Verified in the Planner.
+Screen was LOCKED at fire time; extension file_upload attach recipe (repo CLAUDE.md) worked on both channels.
+
+--- INSTAGRAM / FACEBOOK CAPTION (SOFTBALL, POSTED) ---
+
+December is tomorrow. Write the goal down.
+
+Every player has goals. Most of them live in their head, and a goal in your player's head is a wish. It shifts with every good game and every bad one.
+
+On the page, it's a plan. "100 tee swings a week through December." "Hold a 3.5 this semester." Something your player can see, work toward, and check off.
+
+In 35 years of coaching, the players who got better in the winter could tell me exactly what they were chasing. They had it written down.
+
+New month starts tomorrow. Tonight, one line: one goal, on the page.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Monday · New Month." Headline: "December is tomorrow. Write the goal down." Subline: "A wish in their head. A plan on the page." Below, a real screenshot of the MyGrind app in softball mode, dated Monday, November 30, 2026, showing the Season Goals card: 100 tee swings a week through December (hitting), squat 135 for 5 clean reps by February (strength), hold a 3.5 GPA this semester (academics), and one accomplishment checked off: log something every day in November, achieved Nov 29, 2026.
+
+--- BASEBALL PAIR CAPTION (for @youngsbaseball) ---
+
+A goal in their head is a wish.
+
+On the page, your player can check it off. "100 tee swings a week through December." "Squat 135 for 5 by February." "Hold a 3.5 this semester." Specific, written, and right there every time they open the app.
+
+In 35 years, the players who came back better in the spring knew exactly what they were chasing all winter.
+
+December starts tomorrow. Tonight, one line. (Link in bio.)
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT (baseball): Same card in baseball mode, headline "A goal in their head is a wish." Real MyGrind Season Goals screen dated Monday, November 30, 2026 with three active goals and one November accomplishment checked off.
+
+--- X / TWITTER (POSTED 7:18 AM) ---
+
+December is tomorrow. Write the goal down.
+
+A goal in your player's head is a wish. On the page, it's a plan they can check off.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: Baseball and Softball Goal Setting for December: Write It Down
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball and softball accounts
+[ ] Capture 1 photo or clip for the content bank (a player writing a December goal)
