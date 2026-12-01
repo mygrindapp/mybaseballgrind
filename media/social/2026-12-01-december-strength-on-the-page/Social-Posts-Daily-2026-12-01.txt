@@ -1,0 +1,65 @@
+MYGRIND DAILY SOCIAL — Tuesday, 2026-12-01 (first day of December)
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 335 % 3 = 2)
+Theme: Tuesday tip. Anchor = December (winter = strength + goals; the app's own December calendar reads Maintenance Lifting, Yoga and Flexibility, Winter Break Throwing Rest). Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Workout entry, Lower Power selected, "Why this matters: the legs go first", dated Tuesday, December 1, 2026. Seeded demo data, zero generated pixels.
+  Variety: Workout/Lower Power is new (Speed/Plyo last used 10/8); last 4 days = Season Goals, streak dashboard, Game entry, Long Toss.
+  Both sports: BASEBALL card is the lead (girls-who-play-baseball day); SOFTBALL card ships as the pair. Note: in the softball capture the Lower Power chip did not render as selected (the tip still shows); fine for the phone pair, rerun the capture if you want it highlighted.
+
+STEP ZERO: Meta Planner Tue 1 ALREADY COVERED by the 12:00 PM FB + IG "CODE BLACKFRIDAY" post (scheduled earlier), so no Meta post was created. X last post 11/30, open.
+RESULT: X LIVE 7:16 AM with the BASEBALL 1x1 card ("Made with AI" OFF, real screen), verified on the profile, single post. Screen LOCKED at fire time; extension file_upload attach worked.
+
+--- INSTAGRAM / FACEBOOK CAPTION (for @youngsbaseball, baseball lead card; Meta brand slot already used today) ---
+
+Rest the arm. Build the legs.
+
+December is the month the arm gets a break and the legs get to work. The players I watched come back better in the spring, over 35 years, were not the ones who played the most games. They were the ones who used the winter.
+
+That goes for every player on the roster, including the girls who play baseball. Same lifts, same plan, same payoff.
+
+Here is the catch: winter work is invisible. Nobody sees a Tuesday in December. If it is not written down, by February your player will not remember doing it, and neither will you.
+
+Tonight, one line. What they lifted, how it felt.
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Strength." Headline: "Rest the arm. Build the legs." Subline: "Your player's winter work, on the page the day it happens." Below, a real screenshot of the MyGrind app in baseball mode, dated Tuesday, December 1, 2026, showing a Workout entry: the December training calendar note (maintenance lifting, yoga and flexibility, winter break throwing rest), session types, and Lower Power selected with the tip that lower body explosiveness drives bat speed, throwing velocity, and first-step quickness.
+
+--- SOFTBALL PAIR CAPTION ---
+
+Rest the arm. Build the legs.
+
+December is when the pitching arm rests and the legs get stronger. Bat speed, first-step quickness, a stronger drive off the mound: it all starts from the ground up.
+
+The catch: nobody sees winter work. Written down, your player can read back every December session when spring tryouts and the season come around.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER (POSTED 7:16 AM) ---
+
+Rest the arm. Build the legs.
+
+December for your player (and for every girl on a baseball roster): the legs go first. The winter work counts when it's on the page the day it happens.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: Winter Strength for Baseball and Softball Players: Rest the Arm, Build the Legs
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs (incl. Cyber Monday / BLACKFRIDAY code questions)
+[ ] Leave 5 genuine comments on bigger youth baseball and softball accounts (include 1-2 girls baseball accounts today)
+[ ] Capture 1 photo or clip for the content bank (a winter lift or band session)
