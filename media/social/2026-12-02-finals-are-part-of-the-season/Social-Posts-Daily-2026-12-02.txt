@@ -4,6 +4,9 @@ Theme: Wednesday recruiting/academics. Anchor = December finals (fall semester g
 Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): MyAcademics screen, app's own prompt "Pull every grade right now. If anything is slipping, handle it today, not next week.", 3.67 cumulative, dated Wednesday, December 2, 2026. Seeded demo data, zero generated pixels.
   Variety: last 4 days = Lower Power workout, Season Goals, streak dashboard, Game entry. Academics last used 11/18.
 
+STEP ZERO: Meta Planner Wed 2 empty; X last post 12/1. Not covered.
+POSTING OUTCOME: X LIVE 7:16 AM with the BASEBALL 1x1 card (Made with AI OFF, real screen), verified once on profile. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 card, FB Story toggle ON (fires 7:30 PM). Screen LOCKED; extension file_upload attach worked on both. Glitch: the composer submitted on its own while the IG time was still 9:17 AM; IG post was moved to 7:30 PM via Planner > ... > Reschedule post, Planner verified both at 7:30 PM.
+
 --- INSTAGRAM / FACEBOOK CAPTION (baseball lead) ---
 
 Finals are part of the season.
