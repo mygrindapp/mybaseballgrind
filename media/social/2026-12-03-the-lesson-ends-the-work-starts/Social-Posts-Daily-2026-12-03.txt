@@ -1,0 +1,68 @@
+MYGRIND DAILY SOCIAL — Thursday, 2026-12-03
+Lead audience: SOFTBALL (day-of-year 337 % 3 = 1)
+Theme: Thursday drill/training tip. Anchor = December winter lessons (the off-season cage work). Belief shift: the lesson is 1 hour a week, what your player does between lessons is the other 167. Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Instructor Session entry, Focus = Hitting, "What we worked on: Hands inside the ball. Tee work, high tee then low tee. Front toss to finish." / "What I need to work on: 25 high-tee swings a day before the next lesson. Keep the barrel above my hands." Dated Thursday, December 3, 2026. Seeded demo data, zero generated pixels.
+  Variety: last 4 days = Academics (12/2), Lower Power workout (12/1), Season Goals (11/30), streak dashboard (11/29). Instructor entry last used 10/11.
+STEP ZERO: Meta Planner Thu 3 empty; X last post 12/2. Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the SOFTBALL 1x1 card (Made with AI OFF, real screen), verified on profile, single post. FB + IG scheduled 7:30 PM with the SOFTBALL 4x5 card, FB Story toggle ON (fires 7:30 PM). Screen LOCKED; extension file_upload attach worked on both. Planner verified both 7:30 PM entries.
+Video day note: Thursday is a natural Reel day; script below for Coach's phone. Static card auto-posted so the day is not dark.
+
+--- INSTAGRAM / FACEBOOK CAPTION (softball lead) ---
+
+The lesson ends. The work starts.
+
+December is hitting lesson season. One hour in the cage with an instructor, then a week until the next one. Most of what your player heard in that hour is gone by the time the car pulls into the driveway.
+
+Here is the drill that makes the lesson stick: before the car ride home, your player writes two lines. What we worked on. What I need to work on. One cue, one daily rep count. Then they do that rep count at home until the next lesson.
+
+After 35 years I can tell you the lesson is not what separates players. The six days between lessons are.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Lessons." Headline: "The lesson ends. The work starts." Subline: "Your player writes down the one fix before the car ride home." Below, a real screenshot of the MyGrind app in softball mode, dated Thursday, December 3, 2026, showing an Instructor Session journal entry: focus Hitting, "What we worked on: Hands inside the ball. Tee work, high tee then low tee. Front toss to finish," and "What I need to work on: 25 high-tee swings a day before the next lesson. Keep the barrel above my hands."
+
+--- BASEBALL PAIR CAPTION ---
+
+The lesson ends. The work starts.
+
+Winter lessons are one hour a week. What your player does with the other six days decides whether the cue sticks. Before the car ride home, two lines: what we worked on, what I need to work on. Then do the reps.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (~12s, 9:16 1080x1920, add #reels as 8th tag) ---
+HOOK (0-1.5s), on-screen text: "Your player's hitting lesson is gone by the driveway."
+BODY (1.5-9s): screen-record the MyGrind Instructor Session entry being filled in (or film your player's phone in the car, no face). On-screen: "Before the car ride home: 2 lines." / "What we worked on." / "What I need to work on."
+CLOSE (9-12s): "The lesson is 1 hour. The work is the other 6 days. Tonight, one line." End card: MyGrind mark + mygrindapp.com
+AUDIO: calm acoustic or lo-fi, low volume; no hype track.
+
+--- X / TWITTER ---
+
+The lesson ends. The work starts.
+
+Winter hitting lessons are one hour a week. The six days between them decide if the cue sticks. Before the car ride home: what we worked on, what I need to work on.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: After a Softball or Baseball Hitting Lesson: The 2-Line Habit That Makes It Stick
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth softball and baseball accounts
+[ ] Capture 1 photo or clip for the content bank (a cage or lesson moment, no minors' faces without OK)
