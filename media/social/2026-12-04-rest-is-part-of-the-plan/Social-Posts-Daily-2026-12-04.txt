@@ -1,0 +1,67 @@
+MYGRIND DAILY SOCIAL — Friday, 2026-12-04
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 338 % 3 = 2)
+Theme: Friday parent real-talk. Anchor = December off-season pressure (the "if she's not on a field every weekend she'll fall behind" worry). Belief shift: more games don't make a player better, what they do between games does, and in December some of that is rest. Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Off Day entry, blue "OFF DAY = FULL REST" banner, title "Off day after a heavy week", affirmation "Rest is part of the work. My arm recovers today so it is ready Saturday." Dated Friday, December 4. Seeded demo data, zero generated pixels. Baseball mode for the lead (girls who play baseball), softball mode for the pair.
+  Variety: last 5 days = Instructor (12/3), Academics (12/2), Lower Power workout (12/1), Season Goals (11/30), streak dashboard (11/29). Off Day entry last used 10/30.
+STEP ZERO: Meta Planner Fri 4 empty; X last post 12/3. Not covered.
+POSTING OUTCOME: X LIVE 7:16 AM with the BASEBALL 1x1 card (Made with AI OFF, real screen), verified on profile, single post. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 card, FB Story toggle ON (fires 7:30 PM). Screen LOCKED; extension file_upload attach worked on both. Planner verified both 7:30 PM entries.
+
+--- INSTAGRAM / FACEBOOK CAPTION (girls-who-play-baseball lead) ---
+
+Rest is part of the plan.
+
+Parent real talk for December. If your player is a girl who plays baseball, you have probably felt it: the worry that if they are not on a field every weekend this winter, someone will pass them by.
+
+Here is what 35 years taught me. More games don't make a player better. What they do between games does. And in December, some of what they do between games is rest.
+
+An off day with nothing written down disappears. An off day with a few lines (how the arm feels, what they did to recover, what they are ready for next) becomes part of the plan. Every player on the roster deserves a real off-season plan. Rest is in it.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Off Day." Headline: "Rest is part of the plan." Subline: "Your player writes the off day down. It counts too." Below, a real screenshot of the MyGrind app in baseball mode, dated Friday, December 4, showing an Off Day journal entry: a blue banner reading "Off Day = Full Rest," the title "Off day after a heavy week," and today's affirmation "Rest is part of the work. My arm recovers today so it is ready Saturday."
+
+--- SOFTBALL PAIR CAPTION ---
+
+Rest is part of the plan.
+
+December can feel like a race to stay busy. It is not. More games don't make your player better. What they do between games does, and some of that is rest. Write the off day down: how the arm feels, what they did to recover, what they are ready for next.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (~12s, 9:16 1080x1920, add #reels as 8th tag) ---
+HOOK (0-1.5s), on-screen text: "Worried your player falls behind if they rest in December?"
+BODY (1.5-9s): screen-record the MyGrind Off Day entry (blue "Off Day = Full Rest" banner, title, one line). On-screen: "More games don't make players better." / "What they do between games does." / "Rest counts. Write it down."
+CLOSE (9-12s): "Tonight, one line." End card: MyGrind mark + mygrindapp.com
+AUDIO: calm acoustic or lo-fi, low volume; no hype track.
+
+--- X / TWITTER ---
+
+Rest is part of the plan.
+
+More games don't make a player better. What they do between games does, and in December some of that is rest. Write the off day down: how the arm feels, what they are ready for next.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: Off-Season Rest for Baseball and Softball Players: Why the Off Day Belongs in the Plan
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball, softball, and girls-baseball accounts
+[ ] Capture 1 photo or clip for the content bank (a recovery or arm-care moment, no minors' faces without OK)
