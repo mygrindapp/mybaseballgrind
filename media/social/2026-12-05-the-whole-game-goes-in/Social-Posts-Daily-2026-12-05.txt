@@ -1,0 +1,69 @@
+MYGRIND DAILY SOCIAL — Saturday, 2026-12-05
+Lead audience: BASEBALL (day-of-year 339 % 3 = 0)
+Theme: Saturday game day / "log it after the game", December edition (winter league, scrimmages, makeup games). Belief shift: more games don't make a player better, what they do between games does. Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Game entry, PITCHING + FIELDING lines filled (IP 3, H 2, ER 1, K 4, BB 1 / PO 1, A 2, E 1). Dated Saturday, December 5. Seeded demo data, zero generated pixels. Baseball mode for the lead, softball mode for the pair.
+  Variety: last 5 days = Off Day (12/4), Instructor (12/3), Academics (12/2), Lower Power workout (12/1), Season Goals (11/30). Pitching/fielding lines = first use (batting stat grid last used 10/31).
+  Capture rig: headless Chrome 540x720 @2x, driver = chooseEntryType('game') + fill gs-* + calcGameStats() + scrollIntoView on the Pitching label (stylesheet scroll-margin-top:70px).
+
+--- INSTAGRAM / FACEBOOK CAPTION (baseball lead) ---
+
+The whole game goes in.
+
+Saturday game day, December edition. Winter league, a scrimmage, a makeup game. Whatever your player played today, here is the part most families skip: writing it down.
+
+Most of us walk away remembering one play. The big hit, or the error. Your player usually remembers the error. When they log the whole line tonight (3 innings, 4 strikeouts, 2 assists, and yes, the 1 error), the error becomes what it really was: one play out of many, with a plan for next time.
+
+More games don't make a player better. What they do between games does, and it starts with an honest page tonight.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Game Day." Headline: "The whole game goes in." Subline: "Strikeouts and the error. Your player writes both down." Below, a real screenshot of the MyGrind app in baseball mode, dated Saturday, December 5, showing a Game journal entry with the Pitching line (3 innings, 2 hits, 1 earned run, 4 strikeouts, 1 walk) and the Fielding line (1 putout, 2 assists, 1 error).
+
+--- SOFTBALL PAIR CAPTION ---
+
+The whole game goes in.
+
+Your player will remember the error. Help them remember the rest of the line too: the innings, the strikeouts, the assists. Write the whole game down tonight and one play stops being the whole story. More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (~12s, 9:16 1080x1920, add #reels as 8th tag) ---
+HOOK (0-1.5s), on-screen text: "Your player will remember the error. Here's how to remember the rest."
+BODY (1.5-9s): screen-record the MyGrind Game entry: type the pitching line, then the fielding line, the error last. On-screen: "3 innings. 4 K's. 2 assists." / "1 error. One play, not the whole game." / "More games don't make players better. What they do between games does."
+CLOSE (9-12s): "Tonight, one line." End card: MyGrind mark + mygrindapp.com
+AUDIO: calm acoustic or lo-fi, low volume; no hype track.
+
+--- X / TWITTER ---
+
+The whole game goes in.
+
+Strikeouts and the error. When your player writes the whole line down, one bad play stops being the whole story.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: After the Game: Why Your Baseball or Softball Player Should Log the Whole Stat Line (Errors Too)
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball and softball accounts
+[ ] Capture 1 photo or clip for the content bank (a weekend game or winter workout, no minors' faces without OK)
+
+STEP ZERO: Meta Planner Sat 5 empty; X last post 12/4 (23h). Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the BASEBALL 1x1 card (Made with AI OFF, real screen), "Your post was sent." toast + profile shows it (single post). FB + IG scheduled 7:30 PM with the BASEBALL 4x5 card, FB Story toggle ON (fires 7:30 PM), Boost OFF (clicked Maybe later). Planner verified both 7:30 PM entries on Sat 5. Screen LOCKED; Chrome window 2 could not be fronted (window order frozen) but typing still landed in both composers; extension file_upload attach worked on both.
