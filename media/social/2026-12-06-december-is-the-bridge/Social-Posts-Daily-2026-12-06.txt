@@ -1,0 +1,73 @@
+MYGRIND DAILY SOCIAL — Sunday, 2026-12-06
+Lead audience: SOFTBALL (day-of-year 340 % 3 = 1)
+Theme: Sunday = story / credibility (35 years of watching who came back better). Seasonal anchor = December, the app's "The Bridge" month (maintenance lifting, flexibility, winter-break throwing rest, January plan). Belief shift: more games don't make a player better, what they do between them does. Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Develop > MyCalendar, DECEMBER month opened (intro + Week 1: Maintenance and Flexibility Foundation), dated Sunday, December 6. Seeded demo data, zero generated pixels. Softball mode for the lead, baseball mode for the pair.
+  Variety: last 6 days = Game entry (12/5), Off Day (12/4), Instructor (12/3), Academics (12/2), Lower Power workout (12/1), Season Goals (11/30). MyCalendar last used 11/3.
+  Capture rig: headless Chrome 540x720 @2x, driver = mgTab('calendar','tab-develop') + add `open` to the DECEMBER .month-card + scrollIntoView(.month-body) with stylesheet scroll-margin-top:60px. Softball 4x5 lost the font race on the first build, rebuilt and checked.
+
+--- INSTAGRAM / FACEBOOK CAPTION (softball lead) ---
+
+December is the bridge.
+
+The heavy work from the fall is done. Now the job changes: protect what your player built. Maintenance lifting, real flexibility work, and, when winter break hits, a few weeks of rest for the arm while they are with family.
+
+In 35 years I've watched a lot of players walk into the spring. The ones who came back better were not the ones who played the most in December. They were the ones who knew exactly what they were working on when January started, because it was already written down.
+
+More games don't make your player better. What they do between them does.
+
+Tonight, one line. What is one thing your player wants to own by January?
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Sunday · December." Headline: "December is the bridge." Subline: "Protect what they built. Rest the arm. Walk into January with a plan." Below, a real screenshot of the MyGrind app in softball mode, dated Sunday, December 6, showing the MyCalendar December plan: the month intro (maintenance lifting, yoga, flexibility, winter-break throwing rest, season bat after break) and Week 1: Maintenance and Flexibility Foundation, with weight room, daily stretching, 100 wood-bat swings, and one full rest day.
+
+--- BASEBALL PAIR CAPTION ---
+
+December is the bridge.
+
+Heavy lifting is done. December is for protecting it: maintenance work, flexibility, and the winter-break throwing rest your player's arm has earned. In 35 years, the players who came back better in the spring could tell me exactly what they were working on on January 1st. It was on the page.
+
+More games don't make your player better. What they do between them does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (~12s, 9:16 1080x1920, add #reels as 8th tag) ---
+HOOK (0-1.5s), on-screen text: "December isn't the off-season. It's the bridge."
+BODY (1.5-9s): screen-record MyCalendar: tap Develop, open DECEMBER, scroll the Week 1 plan. On-screen: "Protect what they built." / "Rest the arm over break." / "Walk into January with a plan."
+CLOSE (9-12s): "Tonight, one line." End card: MyGrind mark + mygrindapp.com
+AUDIO: calm acoustic or lo-fi, low volume; no hype track.
+
+--- X / TWITTER ---
+
+December is the bridge.
+
+Protect what your player built, rest the arm over break, and walk into January knowing what they're working on.
+
+More games don't make players better. What they do between them does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500) ---
+Title: December Softball and Baseball Training Plan: Maintenance, Flexibility, and Arm Rest Before the Season
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All built in this folder, both sports.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth softball and baseball accounts
+[ ] Capture 1 photo or clip for the content bank (a stretching or winter workout session, no minors' faces without OK)
+
+STEP ZERO: Meta Planner Sun 6 had only Meta's 11 AM "most active" suggestion, nothing scheduled; X last post 12/5 7:17 AM. Not covered.
+POSTING OUTCOME: X LIVE ~7:3x AM with the SOFTBALL 1x1 card (Made with AI OFF, real screen), "Your post was sent." toast + profile shows it (single post, photo attached). FB + IG scheduled 7:30 PM with the SOFTBALL 4x5 card, FB Story toggle ON (fires 7:30 PM), Boost OFF (clicked Maybe later). Planner verified both 7:30 PM entries on Sun 6. Screen LOCKED; extension file_upload attach worked on both. FB and IG time rows set in separate passes (no auto-submit).
