@@ -1,0 +1,64 @@
+MYGRIND DAILY SOCIAL — Monday, 2026-12-07
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 341 % 3 = 2)
+Theme: Monday = mindset / Today's Grind QOTD card. Seasonal anchor = December (winter: strength, arm rest over break, goals for January). Belief shift: more games don't make a player better, what they do between games, written down, does. Anti-"later" CTA ("Tonight, one line.").
+Format: static card, Today's Grind editorial QOTD (Playfair italic on near-black + gold compass), scripts/build_todays_grind_card.py. Zero generated pixels.
+  Variety: last 7 days were all real-app-screen cream cards (Season Goals, Lower Power workout, Academics, Instructor, Off Day, Game entry, MyCalendar). Last QOTD 11/16. Dark editorial card = new structural axis this week. Sport-neutral text card; the lead lives in the caption.
+Master: media/qotd/todays-grind/december-is-why-it-counts/
+Card text: "December doesn't feel like the season. That's exactly why it counts."
+
+--- INSTAGRAM / FACEBOOK CAPTION (girls-who-play-baseball lead, POSTED) ---
+
+December doesn't feel like the season. That's exactly why it counts.
+
+The fields are quiet, the travel calendar is blank, and finals and holidays fill up the week. For girls who play baseball, this is the stretch where nobody is watching and nothing is on the line. That's the point. Strength work, a few tee sets in the garage, rest for the arm over break, and a clear goal for January.
+
+In 35 years of coaching, the players who walked into spring ready weren't the ones who played the most games. More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line: one thing your player did today, even if it was ten minutes.
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A near-black MyGrind card with the gold compass logo and the eyebrow "Today's Grind." The quote, in cream italic serif: "December doesn't feel like the season. That's exactly why it counts." A short gold rule and "MyGrind" below.
+
+--- SOFTBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+December doesn't feel like the season. That's exactly why it counts.
+
+No tournaments, no showcases, just finals and the holidays. That's where your player's spring gets built: strength work, spins off a tee, a few weeks of rest for the arm, and one clear goal for January.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER (POSTED) ---
+
+December doesn't feel like the season. That's exactly why it counts.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, not built today; use the 9:16 story or skip) ---
+Title: December Baseball and Softball Mindset: Why the Quiet Month Counts
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. 9:16, 4:5, 1:1 built in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger girls baseball / youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a winter strength or garage tee session, no minors' faces without OK)
+
+STEP ZERO: X last post 12/6 7:16 AM; Meta Planner Mon 7 empty. Not covered.
+POSTING OUTCOME: X LIVE 7:15 AM with the 1x1 SQUARE card (Made with AI OFF, no generated pixels); "Your post was sent." toast + profile shows one post with photo. FB + IG scheduled 7:30 PM with the 4x5 FEED card, Facebook Story toggle ON (fires 7:30 PM), Boost OFF (clicked Maybe later). Planner verified both 7:30 PM entries on Mon 7. Screen LOCKED; X tab activated via AppleScript active tab index (window 1 was front), extension file_upload attach worked on both channels.
