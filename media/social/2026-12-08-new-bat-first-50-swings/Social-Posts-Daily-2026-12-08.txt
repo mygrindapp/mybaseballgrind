@@ -1,0 +1,70 @@
+MYGRIND DAILY SOCIAL — Tuesday, 2026-12-08
+Lead audience: BASEBALL (day-of-year 342 % 3 = 0)
+Theme: Tuesday tip + blog drive (no new newsletter/blog post this week, so the link is the evergreen Youth Bat Sizing Guide, seasonal for gift season). Anchor = December (new bats under the tree, winter tee + cage work). Belief shift line included. Anti-"later" CTA ("Tonight, one line: 50 swings, how it felt.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Practice > On My Own, Tee Work + Cages selected, "What did I work on today?" filled with the first-50-swings note, dated Tuesday, December 8, 2026. Seeded demo data, zero generated pixels.
+  Variety: Solo practice with hitting chips = new subject (last 7: QOTD, MyCalendar, Game entry pitching, Off Day, Instructor, Academics, Lower Power workout). Cream card after yesterday's dark QOTD.
+  Both sports: BASEBALL card posted; SOFTBALL card ships as the pair (same files, SOFTBALL prefix).
+  Capture: scratchpad shoot_practice.sh pattern = chooseEntryType('practice') + 900ms later onPracticeModeChipClick('solo') + setSoloWorkTypes('tee,cages') + fill j-what + scrollIntoView(#solo-work-chips) with stylesheet scroll-margin-top:62px. The 1x1 crops the note after its first line (fine for X).
+Card: eyebrow "December · New Bat" / "NEW BAT? LOG THE FIRST 50 SWINGS." / "How it feels, written down the day it happens." / "Tonight, one line."
+
+--- INSTAGRAM / FACEBOOK CAPTION (baseball lead, SCHEDULED) ---
+
+New bat under the tree? Log the first 50 swings.
+
+December is gift season, and a lot of players open a new bat this month. Here's the tip: the first week with a new bat tells you whether it fits. Is it end-heavy? Is your player choking up just to get to the ball? Does it feel slow on the inside pitch? Write it down the day it happens, while it's fresh.
+
+In 35 years of coaching, I've watched players fight the wrong bat for a whole season because nobody wrote down how it felt in December. More games don't make your player better. What they do between games, written down, does.
+
+Still shopping? Our bat sizing guide covers length, weight, drop, and what changes for high school bats in 2028. It's on the MyGrind blog, link in bio.
+
+Tonight, one line: 50 swings, how it felt.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · New Bat." Headline: "New bat? Log the first 50 swings." Subline: "How it feels, written down the day it happens." Below, a real screenshot of the MyGrind app in baseball mode, dated Tuesday, December 8, 2026, showing a practice entry done on my own with Tee Work and Cages selected and the note: "First 50 swings with the new bat. A little end-heavy, so I choked up an inch and stayed short to the ball."
+
+--- SOFTBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+New bat under the tree? Log the first 50 swings.
+
+A new fastpitch bat feels different for a week. Swing weight, the barrel, how it handles the rise ball up in the zone. Your player will forget all of it by the first tournament unless it's written down tonight.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER (POSTED) ---
+
+New bat under the tree? Log the first 50 swings.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- BLOG LINK (for bio / Stories link sticker) ---
+https://www.mygrindapp.com/blog/youth-bat-sizing-guide.html?utm_source=instagram&utm_medium=social&utm_campaign=daily
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: New Bat for Christmas? How to Log the First 50 Swings (Baseball and Softball)
+Link: https://www.mygrindapp.com/blog/youth-bat-sizing-guide.html?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a winter tee or cage session, no minors' faces without OK)
+
+STEP ZERO: X last post 12/7 7:15 AM; Meta Planner Tue 8 empty (only a suggested-time tile). Not covered.
+POSTING OUTCOME: X LIVE 7:16 AM with the BASEBALL 1x1 SQUARE card (Made with AI OFF, real screen); "Your post was sent." toast + profile shows one post with photo. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 FEED card, Facebook Story toggle ON (fires 7:30 PM), Boost OFF; Planner verified both 7:30 PM entries on Tue 8. Screen LOCKED; extension tab was the active tab of front window 1 after set active tab index; file_upload attach worked on both channels.
