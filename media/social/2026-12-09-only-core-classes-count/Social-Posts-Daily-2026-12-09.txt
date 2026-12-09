@@ -1,0 +1,67 @@
+MYGRIND DAILY SOCIAL — Wednesday, 2026-12-09
+Lead audience: SOFTBALL (day-of-year 343 % 3 = 1)
+Theme: Wednesday recruiting / academics. Anchor = December finals, semester grades post this month. Belief shift line included ("That includes the classroom."). Anti-"later" CTA ("Tonight, one line: one class, one grade.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Academics > College Eligibility Status grid (NCAA D1 / D2 / D3 / NAIA / JUCO all green) with NCAA Core GPA 3.60, dated Wednesday, December 9, 2026. Seeded demo data (junior, grad 2028, 2025 + 2026 history + 2027 Q1), zero generated pixels.
+  Variety: College Eligibility grid = new subject (last 7: Solo Practice, QOTD, MyCalendar, Game pitching, Off Day, Instructor, Academics main). Cream card.
+  Both sports: SOFTBALL card posted; BASEBALL card ships as the pair (same files, BASEBALL prefix).
+  Capture: seed page sets ybg_academics + gradYear in ybg_softball_profile, redirects to __demo.html (softball.html + driver at last </body>): mgTab('academics','tab-academics'), 1.5s later renderEligibility() + scrollIntoView the header above #elig-grid with stylesheet scroll-margin-top:70px. Worked first try headless.
+Card: eyebrow "December · Finals" / "NCAA ONLY COUNTS THE CORE CLASSES." / "Semester grades post this month. Log them the day they do." / "Tonight, one line."
+
+--- INSTAGRAM / FACEBOOK CAPTION (softball lead, SCHEDULED) ---
+
+NCAA only counts the core classes.
+
+English, math, science, social studies, foreign language. That's the GPA the eligibility center looks at. Weight training and PE don't move it.
+
+December is finals month, and semester grades post in the next few weeks. The semester grade is the one that gets saved for the year. Have your player log it the day it posts, in the same journal as their softball work, so the core GPA is always a real number and never a guess.
+
+In 35 years of coaching, I've watched talented players lose a recruiting conversation over a transcript nobody was watching. More games don't make your player better. What they do between games, written down, does. That includes the classroom.
+
+Tonight, one line: one class, one grade.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Finals." Headline: "NCAA only counts the core classes." Subline: "Semester grades post this month. Log them the day they do." Below, a real screenshot of the MyGrind app in softball mode, dated Wednesday, December 9, 2026, showing the College Eligibility Status panel with an NCAA Core GPA of 3.60 and green checks for NCAA D1, D2, D3, NAIA, and JUCO.
+
+--- BASEBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+NCAA only counts the core classes.
+
+English, math, science, social studies, foreign language. Semester grades post this month, and that's the number a college coach will ask about. Have your player log it the day it posts, next to their baseball work.
+
+More games don't make your player better. What they do between games, written down, does. That includes the classroom.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+--- X / TWITTER (POSTED) ---
+
+NCAA only counts the core classes. Semester grades post this month.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: NCAA Core GPA: Which Classes Count for Eligibility (Baseball and Softball)
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a report card moment or study-hall-before-practice shot, no minors' faces without OK)
+
+STEP ZERO: X last post 12/8 7:16 AM; Meta Planner Wed 9 empty (only a suggested-time tile). Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the SOFTBALL 1x1 SQUARE card (Made with AI OFF, real screen); "Your post was sent." toast + composer emptied. FB + IG scheduled 7:30 PM with the SOFTBALL 4x5 FEED card, Facebook Story toggle ON (fires 7:30 PM), Boost OFF; Planner verified both 7:30 PM entries on Wed 9. Screen LOCKED; extension tab was tab 5 of 5 in front window 1 after set active tab index; file_upload attach worked on both channels.
