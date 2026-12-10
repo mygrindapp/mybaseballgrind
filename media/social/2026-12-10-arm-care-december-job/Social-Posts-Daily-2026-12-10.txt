@@ -1,0 +1,78 @@
+MYGRIND DAILY SOCIAL — Thursday, 2026-12-10
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 344 % 3 = 2)
+Theme: Thursday drill / training tip (arm care, band routine). Anchor = December, the off-season window when arm care gets built. Belief shift line included. Anti-"later" CTA ("Tonight, one line." / fifteen minutes, one entry).
+Format: VIDEO DAY (Reel/TikTok script below for Coach's phone) + companion static card pair auto-posted. REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Workout entry, "Arm Care / Bands" focus selected, with the app's own "Why this matters" tip and the weighted-ball safety note, dated Thursday, December 10. Seeded demo data, zero generated pixels.
+  Variety: Arm Care / Bands workout = new subject (last 7: College Eligibility, Solo Practice, QOTD, MyCalendar, Game pitching, Off Day, Instructor). Cream card.
+  Both sports: BASEBALL card posted (lead = girls who play baseball, baseball mode); SOFTBALL card ships as the pair.
+  Capture: seed page __shoot_<sport>.html -> __demo_softball.html#journal (softball.html + driver at last </body>): mgTab(journal), chooseEntryType('workout') at 1.2s, selectWoIntensity('light-day') + selectWoFocus('arm-care') + j-wo-lifts filled at 2.6s and again at 4.5s, scrollIntoView(#j-wo-focus-row) with stylesheet scroll-margin-top:110px. Worked first try headless. (Rotational focus skipped: its in-app tip uses "elite".)
+Card: eyebrow "December · Arm Care" / "ARM CARE IS A DECEMBER JOB." / "Ten minutes of bands, most days. Log every set." / "Tonight, one line."
+
+--- INSTAGRAM / FACEBOOK CAPTION (girls-who-play-baseball lead, SCHEDULED) ---
+
+Arm care is a December job.
+
+Girls who play baseball throw the same ball, off the same mound, as everyone else on the roster. Their arm needs the same care, and December is when that care gets built.
+
+The drill: bands, ten minutes, most days. External rotation 2x15 each arm. Pull-aparts 2x15. Y-T-W raises 2x10. Wrist flexion 2x15. A few minutes most days beats one big day a week.
+
+In 35 years of coaching, the arms that held up in May belonged to the players who did the quiet work in December. More games don't make your player better. What they do between games does.
+
+Have your player log the band work in MyGrind tonight. Fifteen minutes, one entry.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Arm Care." Headline: "Arm care is a December job." Subline: "Ten minutes of bands, most days. Log every set." Below, a real screenshot of the MyGrind app in baseball mode, dated Thursday, December 10, showing a workout entry with "Arm Care / Bands" selected and the app's note on why band work matters and when weighted balls are appropriate.
+
+--- SOFTBALL PAIR CAPTION (for a second slot) ---
+
+Arm care is a December job.
+
+Windmill arms need band work just as much as overhand arms. Ten minutes, most days: external rotation, pull-aparts, Y-T-W raises, wrist flexion. A few minutes most days beats one big day a week.
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (9:16 1080x1920, ~15 sec, Coach's phone) ---
+Hook (0-1.5s, on-screen text over a real clip of a player pulling a band): "The arm that holds up in May was built in December."
+Beat 1 (1.5-5s): close shot of band external rotations. Text: "Ten minutes. Most days."
+Beat 2 (5-9s): pull-aparts, then Y-T-W raises. Text: "External rotation · Pull-aparts · Y-T-W · Wrist flexion"
+Beat 3 (9-12s): phone screen recording of MyGrind > Journal > Workout > Arm Care / Bands. Text: "Log every set."
+Close (12-15s): end card "Tonight, one line." + MyGrind gold mark.
+Audio: calm acoustic or lo-fi, low volume, no hype track. Real footage only (granddaughters folder or a new capture), no generated people.
+Caption: use the IG caption above. Hashtags: the girls-who-play-baseball set + #reels as the 8th tag, then #journal #accountability.
+
+--- X / TWITTER (POSTED) ---
+
+Arm care is a December job. Ten minutes of bands, most days, and log every set.
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: Off-Season Arm Care Band Routine for Baseball and Softball Players
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a band-routine clip for the Reel above; no minors' faces without OK)
+
+STEP ZERO: X last post 12/9 (23h); Meta Planner Thu 10 empty (only a suggested-time tile). Not covered.
+POSTING OUTCOME: X LIVE ~7:20 AM with the BASEBALL 1x1 SQUARE card (Made with AI OFF, real screen); "Your post was sent." toast + profile shows one post at 1m, no duplicate. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 FEED card, Facebook Story toggle ON (fires 7:30 PM), Boost OFF; Planner verified both 7:30 PM entries on Thu 10. Screen LOCKED; file_upload attach worked on both channels. Note: right after `set active tab index of window 1 to 6`, Chrome window 1 dropped from 6 tabs to 1 and the extension tab group vanished; a fresh group (tabs_context createIfEmpty) landed as the active tab of window 1 and everything worked from there.
