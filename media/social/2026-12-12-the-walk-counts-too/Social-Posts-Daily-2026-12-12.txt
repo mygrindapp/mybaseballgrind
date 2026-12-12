@@ -1,0 +1,76 @@
+MYGRIND DAILY SOCIAL — Saturday, 2026-12-12
+Lead audience: SOFTBALL (day-of-year 346 % 3 = 1)
+Theme: Saturday game day / "log it after the game", December edition. Belief shift: more games don't make a player better, what they do between games does. Anti-"later" CTA ("Tonight, one line."). Ends with a question (Saturday FB parent-post slot in the week plan).
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): MyStats > Your Progress trend chart with OBP selected, .476 across 12 games, "+.143 since game 1", dated Saturday, December 12. Seeded demo data, zero generated pixels. Softball mode for the lead, baseball mode for the pair.
+  Variety: first time the trend chart is shown FILLED (earlier MyStats cards were the empty state). Last 7: Insights/ACWR, Arm Care workout, College Eligibility, Solo Practice, QOTD, MyCalendar, Game pitching.
+  Capture: shoot-light-dashboard seed + 12 game entries (type 'game', sport set per mode, gameStats ab/h/2b/bb/k/slg) -> softball.html copy with driver mgTab('stats','tab-stats') + setTrendMetric('obp') + scrollIntoView(#stat-trend-card), stylesheet scroll-margin-top:70px. Headless 540x720 @2x.
+Card: eyebrow "Softball · Game Day" (pair: "Baseball · Game Day") / "THE WALK COUNTS TOO." / "On-base percentage sees what the batting average misses." / kicker "Tonight, one line."
+
+--- INSTAGRAM / FACEBOOK CAPTION (softball lead, SCHEDULED) ---
+
+The walk counts too.
+
+Your player goes 0 for 2 today with two walks. On the drive home, all they remember is the 0 for 2. The batting average agrees with them.
+
+On-base percentage tells a different story: on base half the time, two good trips to the plate, two chances to score. That is a softball player seeing the ball well.
+
+When your player logs the game in MyGrind, the app does the math and draws the line for them. AVG, OBP, SLG. One game is a dot. A dozen games shows them what is really getting better, and what to work on before January.
+
+More games don't make your player better. What they do between games does, and that starts with an honest look at today.
+
+Tonight, one line. What is one good thing your player did today that won't show up in the batting average?
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Softball · Game Day." Headline: "The walk counts too." Subline: "On-base percentage sees what the batting average misses." Below, a real screenshot of the MyGrind app in softball mode, dated Saturday, December 12, showing a progress chart with on-base percentage at .476, up .143 since game 1, across 12 games.
+
+--- BASEBALL PAIR CAPTION (for a second slot) ---
+
+The walk counts too.
+
+0 for 2 with two walks feels like a bad day to your player. On-base percentage says they got on base half the time. When they log the game, the app draws the line for them, and a dozen games shows what is really getting better.
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (9:16 1080x1920, ~12 sec, Coach's phone) ---
+Hook (0-1.5s, on-screen text over a real shot of a scorebook or bat bag): "0 for 2 was not a bad day."
+Beat 1 (1.5-5s): text: "Two walks. On base half the time."
+Beat 2 (5-9s): phone screen recording of MyGrind > Stats, tap AVG, then tap OBP and let the line redraw. Text: "The average misses it. On-base doesn't."
+Close (9-12s): "Tonight, one line." End card: MyGrind gold mark + mygrindapp.com
+Audio: calm acoustic or lo-fi, low volume. Real footage only, no minors' faces without OK.
+Caption: the IG caption above. Hashtags: the softball set + #reels as the 8th tag, then #journal #accountability.
+
+--- X / TWITTER (POSTED) ---
+
+The walk counts too.
+
+0 for 2 with two walks reads like a bad day. On-base percentage says your player got on base half the time.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: The Softball Stat Most Parents Miss: Why On-Base Percentage Beats Batting Average
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a scorebook page or bat bag for the Reel above; no minors' faces)
+
+STEP ZERO: X last post 12/11 7:18 AM (23h); Meta Planner Sat 12 empty. Not covered.
+POSTING OUTCOME: X LIVE 7:18 AM with the SOFTBALL 1x1 SQUARE card (Made with AI OFF, real screen); "Your post was sent." toast + empty composer. FB + IG scheduled 7:30 PM with the SOFTBALL 4x5 FEED card (1080 x 1350), Facebook Story toggle ON (fires 7:30 PM), Public, Boost OFF; Planner shows Sat 12 with 7:30 PM Facebook + 7:30 PM Instagram entries. Screen LOCKED; file_upload attach worked on both channels. No X modal.
