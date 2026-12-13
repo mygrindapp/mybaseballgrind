@@ -1,0 +1,77 @@
+MYGRIND DAILY SOCIAL — Sunday, 2026-12-13
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 347 % 3 = 2)
+Theme: Sunday story / credibility (35 years of coaching: the players who got better could tell you what they did that week). Belief shift: more games don't make a player better, what they do between games does. Anti-"later" CTA ("Tonight, one line.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > "Your Last 7 Days" strip (6/7 days logged, 6 entries, 490 reps, 6 day streak) over the 7 DAYS filter and dated entries, dated Sunday, December 13, 2026. Seeded demo data, zero generated pixels. Baseball mode for the lead (girls who play baseball), softball mode for the pair.
+  Variety: week strip last used 11/15. Last 7: MyStats OBP, Insights/ACWR, Arm Care, College Eligibility, Solo Practice, QOTD, MyCalendar.
+  Capture: shoot-light-dashboard seed -> softball.html copy with driver mgTab('journal') + renderJournalWeekStrip() at 2.5s, scrollIntoView(#journal-week-strip) at 4.5s, stylesheet scroll-margin-top:70px. Headless 540x720 @2x.
+  NOTE: tried a FILLED Reflection entry first; light mode still renders typed reflection text dark-on-black (unreadable, the app bug logged 11/6). Not shipped.
+Card: eyebrow "Sunday · December" / "SEVEN DAYS. ONE HONEST LOOK." / "The players who got better could tell you what they did this week." / kicker "Tonight, one line."
+
+--- INSTAGRAM / FACEBOOK CAPTION (SCHEDULED) ---
+
+Seven days. One honest look.
+
+After 35 years of coaching, here is what I noticed about the players who actually got better: on Sunday night, they could tell you what they did that week. Not a feeling. The actual work. How many days they threw, what they hit off the tee, which day they rested.
+
+The girls who play baseball on my rosters were no different. The ones who kept a record of the work walked into spring knowing exactly where they stood.
+
+December is quiet. No games, no box scores. That is why the week has to be written down, or it disappears.
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line. Sit down with your player, open the Journal, tap 7 Days, and ask one question: what was the best day this week, and why?
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Sunday · December." Headline: "Seven days. One honest look." Subline: "The players who got better could tell you what they did this week." Below, a real screenshot of the MyGrind app in baseball mode, dated Sunday, December 13, 2026, showing the Journal's Your Last 7 Days summary: 6 of 7 days logged, 6 entries, 490 reps, a 6 day streak, and the week's dated practice and game entries.
+
+--- SOFTBALL PAIR CAPTION (for a second slot) ---
+
+Seven days. One honest look.
+
+The players who got better could tell you on Sunday night what they did that week. The throws, the swings, the rest day. December has no box scores, so the week has to be written down or it disappears.
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- REEL / TIKTOK SCRIPT (9:16 1080x1920, ~12 sec, Coach's phone) ---
+Hook (0-1.5s, on-screen text over a real shot of a phone on the kitchen table Sunday night): "Can your player tell you what they did this week?"
+Beat 1 (1.5-5s): text: "35 years. The ones who got better could."
+Beat 2 (5-9s): screen recording of MyGrind > Journal > tap 7 Days, the week strip fills in. Text: "6 of 7 days. 490 reps. Written down."
+Close (9-12s): "Tonight, one line." End card: MyGrind gold mark + mygrindapp.com
+Audio: calm acoustic, low. Real footage only, no minors' faces without OK.
+Caption: the IG caption above. Hashtags: girls-who-play-baseball set + #reels as the 8th tag, then #journal #accountability.
+
+--- X / TWITTER (POSTED) ---
+
+Seven days. One honest look.
+
+After 35 years of coaching: the players who got better could tell you on Sunday night what they did that week. More games don't do that. Writing it down does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: The Sunday Night Question That Shows If Your Player Is Really Improving
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts (include one girls-baseball account)
+[ ] Capture 1 photo or clip for the content bank (phone on the kitchen table Sunday night for the Reel above; no minors' faces)
+
+STEP ZERO: X last post 12/12 7:18 AM; Meta Planner Sun 13 empty. Not covered.
+POSTING OUTCOME: X LIVE ~7:26 AM with the BASEBALL 1x1 SQUARE card (Made with AI OFF, real screen); "Your post was sent." toast + empty composer. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 FEED card (1080 x 1350), Facebook Story toggle ON (fires 7:30 PM), Public, Boost OFF; Planner shows Sun 13 with 7:30 PM Facebook + 7:30 PM Instagram entries with the card. Screen LOCKED; file_upload attach worked on both channels (Meta via the __mgFileInput patch). Composer tab was tab 5 of 5 in front window 1; set active tab index was enough. No X modal.
