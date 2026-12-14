@@ -1,0 +1,64 @@
+MYGRIND DAILY SOCIAL — Monday, 2026-12-14
+Lead audience: BASEBALL (day-of-year 348 % 3 = 0)
+Theme: Monday = mindset / Today's Grind QOTD card. Seasonal anchor = mid-December, two and a half weeks to New Year's (winter: strength, arm rest, spring goals). Belief shift: more games don't make a player better, what they do between games, written down, does. Anti-"later" is the whole card: don't wait for January.
+Format: static card, Today's Grind editorial QOTD (Playfair italic on near-black + gold compass), scripts/build_todays_grind_card.py. Zero generated pixels.
+  Variety: last 6 days were cream real-app-screen cards (Solo Practice, College Eligibility, Arm Care, ACWR Insights, MyStats OBP, Journal week). Dark editorial QOTD = the structural change. Sport-neutral text card; the lead lives in the caption.
+Master: media/qotd/todays-grind/dont-wait-for-january/
+Card text: "Don't wait for January. The habit your player starts tonight is two weeks old by New Year's."
+
+--- INSTAGRAM / FACEBOOK CAPTION (baseball lead, POSTED) ---
+
+Don't wait for January. The habit your player starts tonight is two weeks old by New Year's.
+
+Every December, families say the same thing: we'll start after the holidays. Then January shows up with a fresh calendar and no habit behind it. The players I watched grow over 35 years didn't start big. They started small, on an ordinary night, and kept going.
+
+This week can look like strength work, a few tee sets in the garage, rest for the arm, and one goal for spring written down. More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line. One thing your player did today, even if it was ten minutes.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT: A near-black MyGrind card with the gold compass logo and the eyebrow "Today's Grind." The quote, in cream italic serif: "Don't wait for January. The habit your player starts tonight is two weeks old by New Year's." A short gold rule and "MyGrind" below.
+
+--- SOFTBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+Don't wait for January. The habit your player starts tonight is two weeks old by New Year's.
+
+The holidays make "we'll start after break" sound reasonable. It's also how spring sneaks up. A few spins off the tee, some strength work, rest for the arm, and one goal for the season written down. That's a December your player can build on.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER (POSTED) ---
+
+Don't wait for January. The habit your player starts tonight is two weeks old by New Year's.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, not built; QOTD builder makes 9:16/4:5/1:1) ---
+Title: Don't Wait for January: A Winter Habit for Baseball and Softball Players
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. 9:16, 4:5, 1:1 built in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / travel ball parent accounts
+[ ] Capture 1 photo or clip for the content bank (a winter garage tee or strength session, no minors' faces without OK)
+
+STEP ZERO: X last post 12/13 7:19 AM; Meta Planner Mon 14 empty (only an IG "active time" suggestion). Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the 1x1 SQUARE card (inline home composer, file_upload, cmd+Return; Made with AI OFF, no generated pixels). FB + IG scheduled 7:30 PM with the 4x5 FEED card (__mgFileInput patch + file_upload), Facebook Story toggle ON (fires 7:30 PM), Boost OFF. FB and IG time rows set in separate batches, both zoom-verified 07:30 PM. Planner shows 7:30 PM FB + 7:30 PM IG entries with the card on Mon 14. Screen LOCKED; composer fronted with `set active tab index` (tab 7 of 7, window 1).
