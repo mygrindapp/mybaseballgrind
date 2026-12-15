@@ -1,0 +1,72 @@
+MYGRIND DAILY SOCIAL — Tuesday, 2026-12-15
+Lead audience: SOFTBALL (day-of-year 349 % 3 = 1)
+Theme: Tuesday tip + blog drive (link = evergreen month-by-month Training Calendar, seasonal for December strength work). Anchor = December strength season. Belief shift line included. Anti-"later" CTA ("Tonight, one line: four lifts, how they felt.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Workout > Core / Anti-Rotation selected, "Why this matters" tip, Pallof Press / Dead Bug / Side Plank checked, dated Tuesday, December 15, 2026. Seeded demo data, zero generated pixels.
+  Variety: Core workout = new subject (last 7: QOTD, Journal week strip, MyStats OBP, Check-In ACWR, Arm Care workout, Eligibility grid, Solo practice).
+  Both sports: SOFTBALL card posted; BASEBALL card ships as the pair.
+  Capture: seed __shoot_<sport>.html -> __demo.html#journal (softball.html + driver at last </body>): mgTab(journal) 0.6s, chooseEntryType('workout') 1.2s, selectWoIntensity('maintenance') + selectWoFocus('core') + j-wo-lifts filled + _refreshWoLiftChips() at 2.6s and 4.5s, scrollIntoView(#j-wo-focus-row) with stylesheet scroll-margin-top:110px. Worked first try. Core tip text is clean (no hype words).
+Card: eyebrow "December · Core Work" / "THE SWING STARTS IN THE MIDDLE." / "Four core lifts, logged. Winter work that shows up in spring." / "Tonight, one line." Fonts verified on a contact sheet, all 8 sizes clean.
+
+--- INSTAGRAM / FACEBOOK CAPTION (softball lead, SCHEDULED) ---
+
+The swing starts in the middle.
+
+December is strength season, and the piece most players skip is the core. Not crunches. Anti-rotation work: Pallof press, dead bugs, side planks, suitcase carries. The core holds the hips and shoulders together so the power from the legs actually reaches the bat. For a fastpitch hitter, that is the difference between a swing that stays connected and one that leaks early.
+
+Here's the tip: log the sets. Four lifts, the reps, how it felt. In March your player can look back and see the winter instead of guessing at it.
+
+In 35 years of coaching, the players who came back in spring swinging better were not the ones who played the most games. More games don't make your player better. What they do between games, written down, does.
+
+Our month-by-month training calendar lays out what December and January should look like for baseball and softball. It's on the MyGrind blog, link in bio.
+
+Tonight, one line: four lifts, how they felt.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Core Work." Headline: "The swing starts in the middle." Subline: "Four core lifts, logged. Winter work that shows up in spring." Below, a real screenshot of the MyGrind app in softball mode, dated Tuesday, December 15, 2026, showing a workout entry with Core / Anti-Rotation selected, the tip "A stable core transfers force from legs to arms," and Pallof Press, Dead Bug, and Side Plank checked off.
+
+--- BASEBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+The swing starts in the middle.
+
+December is when the strength gets built, and the core is the part players skip. Pallof press, dead bugs, side planks, suitcase carries. That is what keeps the hips and shoulders working together so the bat speed shows up in spring.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line: four lifts, how they felt.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+--- X / TWITTER (POSTED) ---
+
+The swing starts in the middle.
+
+December core work, logged. More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- BLOG LINK (for bio / Stories link sticker) ---
+https://www.mygrindapp.com/blog/youth-baseball-softball-training-calendar.html?utm_source=instagram&utm_medium=social&utm_campaign=daily
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: December Core Work for Softball and Baseball Players: Log the Sets
+Link: https://www.mygrindapp.com/blog/youth-baseball-softball-training-calendar.html?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a winter core or band session, no minors' faces without OK)
+
+STEP ZERO: X last post 12/14 7:16 AM; Meta Planner Tue 15 empty (only a suggested-time tile). Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the SOFTBALL 1x1 SQUARE card (Made with AI OFF, real screen); "Your post was sent." toast + composer emptied. FB + IG scheduled 7:30 PM with the SOFTBALL 4x5 FEED card, Facebook Story toggle ON (fires 7:30 PM), Boost OFF; Planner verified both 7:30 PM entries on Tue 15. Screen LOCKED; extension tab was tab 3 of 3 in window 1 (behind GA4), set active tab index was enough; file_upload attach worked on both channels. FB and IG time rows set in separate batches.
