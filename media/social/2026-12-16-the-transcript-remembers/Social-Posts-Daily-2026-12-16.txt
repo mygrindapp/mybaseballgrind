@@ -1,0 +1,69 @@
+MYGRIND DAILY SOCIAL — Wednesday, 2026-12-16
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 350 % 3 = 2)
+Theme: Wednesday recruiting / academics. Anchor = December finals, fall semester grades post this month and stay on the transcript. Belief shift line included ("That includes the classroom."). Anti-"later" CTA ("Tonight, one line: one class, one grade.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Academics > Academic History (multi-year transcript): Cumulative GPA 3.67 / wt 3.70, Semester GPA Trend 3.20 -> 3.80 up 0.60 across 5 semesters, 2026-27 11th Grade (Junior) IN PROGRESS with Q1/Q2 grades, 2025-26 10th Grade 3.80, 2024-25 9th Grade 3.40. Dated Wednesday, December 16, 2026. Seeded demo data, zero generated pixels.
+  Variety: Academic History card = new subject, never used before (last 7: Core workout, QOTD, Journal Last 7 Days, MyStats OBP, Check-In ACWR, Arm Care workout, Eligibility grid).
+  Both sports: BASEBALL card posted (girls-who-play-baseball lead); SOFTBALL card ships as the pair.
+  Capture: rig = shoot-light-dashboard.html copy with ybg_academics replaced (current schoolYear 2027 Q1+Q2 only, history 2026 10th + 2025 9th, five core classes each, English 11 HON) + profile gradYear 2028 / grade "11th Grade" + sessionStorage mg_skip_qotd_once, redirect to __demo.html#academics (softball.html, splash + theme toggle hidden, driver at LAST </body>: mgTab('academics') at 0.8s, renderAcademicHistory() + scrollIntoView(#acad-history-card) at 2.3s and 4.3s, scroll-margin-top:70px). Headless Chrome 540x720 @2x, --virtual-time-budget=9000. Worked first try.
+Card: eyebrow "December · Finals" / "THE TRANSCRIPT REMEMBERS EVERY SEMESTER." / "Fall semester closes this month. It stays on the record." / "Tonight, one line." First build used eyebrow "December · Semester Grades" (wrapped on 2x3/4x5/9x16) and a longer subline that crowded the phone on 4x5; shortened, rebuilt, contact sheet clean on all 8.
+
+--- INSTAGRAM / FACEBOOK CAPTION (girls-who-play-baseball lead, SCHEDULED) ---
+
+The transcript remembers every semester.
+
+Fall semester ends this month, and the grade that posts is the one that stays. Freshman year counts. Sophomore year counts. A college coach looking at your player later will see all of it, not just the last good quarter.
+
+For girls who play baseball, playing after high school often means making your own case to coaches. A real, complete transcript is part of that case, and it should never be a guess pulled together the night before an email goes out.
+
+That's why MyGrind keeps it in one place: every class, every quarter, every semester, with the GPA trend right on top. When the semester grade posts, your player logs it next to the practice and game work.
+
+In 35 years of coaching, I've seen it over and over. More games don't make your player better. What they do between games, written down, does. That includes the classroom.
+
+Tonight, one line: one class, one grade.
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Finals." Headline: "The transcript remembers every semester." Subline: "Fall semester closes this month. It stays on the record." Below, a real screenshot of the MyGrind app in baseball mode, dated Wednesday, December 16, 2026, showing the Academic History screen: cumulative GPA 3.67, a semester GPA trend rising from 3.20 to 3.80 across five semesters, the junior year in progress with first and second quarter grades, and the sophomore and freshman years saved below.
+
+--- SOFTBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+The transcript remembers every semester.
+
+Fall semester grades post this month, and they stay. Freshman year, sophomore year, all of it shows up when a college coach asks about grades. Have your player log the semester grade the day it posts, right next to their softball work.
+
+More games don't make your player better. What they do between games, written down, does. That includes the classroom.
+
+Tonight, one line: one class, one grade.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER ---
+
+The transcript remembers every semester.
+
+Fall grades post this month and they stay. More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: The Transcript Remembers Every Semester: Track Your Player's Grades All Four Years
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts (include one girls-baseball account today)
+[ ] Capture 1 photo or clip for the content bank (a study-hall or homework-then-practice moment, no minors' faces without OK)
+
+STEP ZERO: X last post 12/15 7:17 AM; Meta Planner Wed 16 empty. Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the BASEBALL 1x1 SQUARE card (Made with AI OFF, real screen); profile showed it "17s" ago with a 540x540 media image. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 FEED card (1080 x 1350 thumbnail), Facebook Story toggle ON (fires 7:30 PM), Boost OFF; Planner verified both 7:30 PM entries on Wed 16. Screen UNLOCKED, single MCP tab, no fronting needed. X: find returned the modal's file input directly, file_upload + type + cmd+Return worked. Meta: __mgFileInput patch + file_upload; FB and IG time rows set in separate batches, spinbuttons read 7/30/PM on both before Schedule.
