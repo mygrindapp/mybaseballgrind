@@ -1,0 +1,67 @@
+MYGRIND DAILY SOCIAL — Thursday, 2026-12-17
+Lead audience: BASEBALL (day-of-year 351 % 3 = 0)
+Theme: Thursday drill / training tip (garage glove work, short hops off a wall). Anchor = December, no games, dark by five. Belief shift line included. Anti-"later" CTA ("Tonight, one line: how many, and what you missed.").
+Format: static card pair, REAL APP SCREEN (scripts/build_social_appscreen_card.py): Journal > Practice > On My Own, Fielding chip selected, "What did I work on today?" filled with "Garage glove work, 15 min. 50 short hops off the wall, backhand and forehand. Stayed low, soft hands. Missed 6, all backhands.", dated Thursday, December 17, 2026. Seeded demo data, zero generated pixels.
+  Variety: Solo practice with FIELDING chip = new subject (last 7: Academic History, Core workout, QOTD, Journal Last 7 Days, MyStats OBP, Check-In ACWR, Arm Care workout). Last solo-practice card was 12/08 with hitting chips.
+  Both sports: BASEBALL card posted; SOFTBALL card ships as the pair.
+  Capture: scratchpad rig (symlinked non-dot repo entries, http.server on 127.0.0.1:8766). __demo.html = softball.html + driver before last </body>: mgTab('journal') at 0.8s, chooseEntryType('practice') +0.6s, onPracticeModeChipClick('solo') + setSoloWorkTypes('fielding') + fill j-what +0.9s, scrollIntoView(#solo-work-chips) with scroll-margin-top:62px (again at 4.3s). Seed page = shoot-light-dashboard.html with mg_sport per sport and sessionStorage mg_skip_qotd_once. Headless 540x720 @2x, --virtual-time-budget=9000. Worked first try.
+Card: eyebrow "December · Fielding" / "50 SHORT HOPS. ONE LINE." / "Fifteen minutes in the garage counts. Write down what you missed." / "Tonight, one line." First build used "December · Glove Work" which wrapped on 9x16; shortened and rebuilt.
+
+--- INSTAGRAM / FACEBOOK CAPTION (baseball lead, SCHEDULED) ---
+
+50 short hops. One line.
+
+December is when glove work gets quiet. No games, no field, dark by five. That's exactly why it matters. Fifteen minutes in the garage with a wall and a ball: short hops on the forehand, short hops on the backhand, stay low, soft hands, let the ball come to you.
+
+Then the part almost nobody does. Your player writes down what happened. Not "fielding, good." Something real: "50 short hops, missed 6, all backhands." Now tomorrow has a plan. Next week they can see whether the backhand is catching up.
+
+In 35 years of coaching, I've watched it over and over. More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line: how many, and what you missed.
+
+Log it. Own it.
+Coach
+
+#travelballparent #youthbaseballparent #highschoolbaseball #littleleaguelife #baseballparents #playerdevelopment #scvbaseball #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "December · Fielding." Headline: "50 short hops. One line." Subline: "Fifteen minutes in the garage counts. Write down what you missed." Below, a real screenshot of the MyGrind app in baseball mode, dated Thursday, December 17, 2026, showing a practice entry done on their own with the Fielding chip selected and the note: "Garage glove work, 15 min. 50 short hops off the wall, backhand and forehand. Stayed low, soft hands. Missed 6, all backhands."
+
+--- SOFTBALL PAIR CAPTION (for @youngsbaseball or a second slot) ---
+
+50 short hops. One line.
+
+No games in December, but the glove doesn't have to go in the bag. Fifteen minutes against a wall: short hops, forehand and backhand, stay low, soft hands. Then your player writes down how many and what they missed. That line is tomorrow's plan.
+
+More games don't make your player better. What they do between games, written down, does.
+
+Tonight, one line: how many, and what you missed.
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER ---
+
+50 short hops. One line.
+
+Fifteen minutes of garage glove work in December counts. More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: 50 Short Hops: A 15-Minute Winter Glove Work Drill Your Player Can Log
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (a garage or backyard wall-ball moment, no minors' faces without OK)
+
+STEP ZERO: Meta Planner Thu 17 empty; X last post 12/16. Not covered.
+POSTING OUTCOME: X LIVE ~7:2x AM with the BASEBALL 1x1 SQUARE card (inline home composer, find -> file_upload, cmd+Return; Made with AI OFF, real screen); "Your post was sent." toast + post shown "Now" with the card. FB + IG scheduled 7:30 PM with the BASEBALL 4x5 FEED card (1080 x 1350) via the __mgFileInput patch + file_upload, Facebook Story toggle ON (fires 7:30 PM), Public, Boost OFF; FB and IG time rows set in separate batches, spinbuttons 7/30/PM on both. Planner verified Thu 17 with 7:30 PM Facebook + 7:30 PM Instagram entries showing the card. Screen LOCKED; fresh extension tab group, no fronting needed. Gotcha: after toggling Set date and time the page scrolled back, so JS-derived coordinates were stale; re-screenshot before clicking the hours segment.
