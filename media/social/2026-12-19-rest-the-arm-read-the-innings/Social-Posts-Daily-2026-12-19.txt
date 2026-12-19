@@ -1,0 +1,78 @@
+MYGRIND DAILY SOCIAL: Saturday, 2026-12-19
+Lead audience: GIRLS WHO PLAY BASEBALL (day-of-year 353 % 3 = 2)
+Theme: Saturday game day / "log it after the game", winter break edition: no game today, so read the games already logged. Anchor = the app's own December Week 3 plan ("Winter Break: Throwing Rest"). Belief shift line included. Anti-"later" CTA ("Tonight, one line.").
+Format: VIDEO DAY (Reel/TikTok script below for Coach's phone) + companion static card pair auto-posted. REAL APP SCREEN (scripts/build_social_appscreen_card.py): MyStats > Your Progress trend chart with ERA selected, 2.84 across 8 games, down 1.66 since game 1 (softball pair: 2.21, per 7 innings). Seeded demo data, zero generated pixels.
+  Variety: ERA view = first use. Last 7: Check-In note, Solo Fielding, Academic History, Core workout, QOTD, Last 7 Days, MyStats OBP.
+  Both sports: BASEBALL card posts; SOFTBALL card ships as the pair.
+
+--- INSTAGRAM / FACEBOOK CAPTION (lead, SCHEDULED) ---
+
+Rest the arm. Read the innings.
+
+First Saturday of winter break. No game, no bullpen, no long toss. If your player pitches, this is when the arm gets its time off.
+
+That doesn't mean the season disappears. Every inning they logged is still there, and today is a good day to sit down and read it. When did the ERA start coming down? What changed that week? More strikes early? Better sleep? A grip that finally felt right?
+
+This one is for the girls who play baseball, too. If she took the mound this fall, her innings belong on the page like every other pitcher's on the roster.
+
+More games don't make your player better. What they do between games does. In 35 years of coaching, the pitchers who came back better in spring were the ones who knew what worked in the fall.
+
+Log the game in MyGrind and the app draws the line for them. One start is a dot. Eight starts is a story.
+
+Tonight, one line: what was working the last time they pitched well?
+
+Log it. Own it.
+Coach
+
+#girlswhoplaybaseball #girlsbaseball #baseballforall #youthbaseballparent #baseballparents #playerdevelopment #travelballlife #journal #accountability
+
+ALT TEXT: A cream MyGrind card with the gold compass logo and the eyebrow "Baseball · Pitching." Headline: "Rest the arm. Read the innings." Subline: "Winter break is for throwing rest. The season is already on the page." Below, a real screenshot of the MyGrind app in baseball mode showing a progress chart with ERA at 2.84, down 1.66 since game 1, across 8 games.
+
+--- SOFTBALL PAIR CAPTION (for a second slot) ---
+
+Rest the arm. Read the innings.
+
+Winter break is here, and your pitcher's arm has earned some time off. The season is still on the page. Sit down together and find the week the ERA started coming down. What changed?
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line: what was working the last time they pitched well?
+
+Log it. Own it.
+Coach
+
+#travelsoftball #fastpitchfamily #softballparents #highschoolsoftball #softballrecruit #playerdevelopment #fastpitchsoftball #journal #accountability
+
+--- X / TWITTER (BASEBALL 1x1 SQUARE) ---
+
+Rest the arm. Read the innings.
+
+Winter break is for throwing rest. The season is already on the page.
+
+More games don't make your player better. What they do between games does.
+
+Tonight, one line.
+https://www.mygrindapp.com/?utm_source=x&utm_medium=social&utm_campaign=daily
+#journal #accountability
+
+--- REEL / TIKTOK SCRIPT (phone, 9:16 1080x1920, ~12s) ---
+Hook (0 to 1.5s), on-screen text over a real shot of a glove hung up or a ball bucket put away: "No throwing today. On purpose."
+Beat 1 (1.5 to 5s): text: "Winter break is when the arm rests."
+Beat 2 (5 to 9s): phone screen recording of MyGrind > Stats, tap ERA, let the line draw. Text: "But the innings are still on the page."
+Close (9 to 12s): "Tonight, one line." then "Log it. Own it."
+Audio: calm acoustic or lo-fi, low volume. Real footage only, no minors' faces without OK. Caption = the caption above with #reels added as the 8th tag, before #journal #accountability.
+
+--- PINTEREST (2:3 1000x1500, BUILT) ---
+Title: What a Young Pitcher Should Do Over Winter Break
+Link: https://www.mygrindapp.com/?utm_source=pinterest&utm_medium=social&utm_campaign=daily
+
+--- EXPORT SIZES ---
+9:16 = 1080x1920 (Story/Reel) | 4:5 = 1080x1350 (IG/FB feed) | 1:1 = 1080x1080 (X) | Pinterest 2:3 = 1000x1500. All four built for both sports in this folder.
+
+--- GROWTH ACTIONS ---
+[ ] Reply to ALL comments and DMs
+[ ] Leave 5 genuine comments on bigger youth baseball / softball accounts
+[ ] Capture 1 photo or clip for the content bank (glove hung up, ball bucket put away)
+
+STEP ZERO: Meta Planner Sat 19 empty; X last post 12/18. Not covered.
+POSTING OUTCOME: X LIVE 7:16 AM with the BASEBALL 1x1 card (https://x.com/MyGrindapp/status/2134306824983892302), Made with AI OFF (real screen). FB + IG scheduled 7:30 PM with the BASEBALL 4x5 FEED card, Facebook Story toggle ON (fires 7:30 PM), Public, Boost OFF. Planner verified Sat 19: 7:30 PM Facebook + 7:30 PM Instagram, both showing the card. Screen LOCKED.
